@@ -34,6 +34,8 @@ Bedrock is the developer-friendly version of Wordpress.
 
 `cd bedrock`
 
+Installing multisite compatibility from the beginning in case you want that.
+
 `composer require roots/multisite-url-fixer`
 
 ### Technical Requirements
@@ -47,6 +49,7 @@ These enable php (the programming language Wordpress is written in) extensions r
 ### Assets
 
 You want to store uploaded assets (images) in the cloud, not on the server or in the repo. This makes it cheaper and faster to show them to people who download them from the cloud.
+
 The AWS file system is called S3 and the cloud for sharing assets is called Cloudfront.
 
 `composer require wpackagist-plugin/amazon-web-services`
@@ -61,6 +64,6 @@ If you forget your password you'll need to reset with an email. Site subscribers
 
 ### Security
 
-SECURITY!
+[SECURITY!](https://www.youtube.com/watch?v=aKV3jXOiPOU)
 
 `composer require wpackagist-plugin/wp-cerber`
