@@ -8,15 +8,23 @@ Steps followed when setting up the Wordpress server on AWS EC2 Amazon Linux 2 co
 
 `cd ~`
 
-sudo curl -sS https://getcomposer.org/installer | sudo php
-sudo mv composer.phar /usr/local/bin/composer
-sudo ln -s /usr/local/bin/composer /usr/bin/composer
-composer --version
-sudo composer self-update 1.10.6
-composer --version
-cd bedrock
-composer create-project roots/bedrock
-composer require roots/multisite-url-fixer
+`sudo curl -sS https://getcomposer.org/installer | sudo php`
+
+`sudo mv composer.phar /usr/local/bin/composer`
+
+`sudo ln -s /usr/local/bin/composer /usr/bin/composer`
+
+`composer --version`
+
+`sudo composer self-update 1.10.6`
+
+`composer --version`
+
+`cd bedrock`
+
+`composer create-project roots/bedrock`
+
+`composer require roots/multisite-url-fixer`
 
 ### Technical Requirements
 
