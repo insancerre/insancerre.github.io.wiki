@@ -6,6 +6,10 @@ Steps followed when setting up the Wordpress server on AWS EC2 Amazon Linux 2 co
 
 ## Installing Composer and Plugins
 
+### Downloading Composer
+
+We will work in the ec2-user's home directory `/home/ec2-user/` (`~` is an alias for `$HOME`).
+
 `cd ~`
 
 `sudo curl -sS https://getcomposer.org/installer | sudo php`
@@ -16,13 +20,19 @@ Steps followed when setting up the Wordpress server on AWS EC2 Amazon Linux 2 co
 
 `composer --version`
 
+Composer 2.0 is the default as of October, 2019. It is too new for many good plugins and needs to be rolled back for compatibility.
+
 `sudo composer self-update 1.10.6`
 
 `composer --version`
 
-`cd bedrock`
+### Install Wordpress Bedrock
+
+Bedrock is the developer-friendly version of Wordpress.
 
 `composer create-project roots/bedrock`
+
+`cd bedrock`
 
 `composer require roots/multisite-url-fixer`
 
