@@ -1,6 +1,6 @@
 # Wordpress Server
 
-## What this is.
+## What This Is
 
 Steps followed when setting up the Wordpress server on AWS EC2 Amazon Linux 2 computer.
 
