@@ -1,3 +1,3 @@
-insancerre.com/wp/wp-admin
+http://insancerre.com/wp/wp-admin
 
 password: rOli@VoNVjFOJFtVFB
